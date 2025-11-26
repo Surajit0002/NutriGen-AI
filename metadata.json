@@ -1,0 +1,5 @@
+{
+  "name": "NutriGen AI",
+  "description": "An intelligent recipe and diet plan generator powered by Gemini. Create custom recipes, weekly meal plans, and visualize your food with AI-generated images.",
+  "requestFramePermissions": []
+}
